@@ -1,0 +1,2083 @@
+# Copyright (C) 2026 PMS
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PMS Chat AI Lite 0.2.34\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pms-chat-ai\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-02T00:59:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pms-chat-ai\n"
+
+#. Plugin Name of the plugin
+#: pms-chat-ai.php
+msgid "PMS Chat AI Lite"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: pms-chat-ai.php
+msgid "https://pmscripts.com/chat-ai/"
+msgstr ""
+
+#. Description of the plugin
+#: pms-chat-ai.php
+msgid "AI sales and customer-service advisor that answers visitors in a chat window on your site, using your own OpenAI or Anthropic API key."
+msgstr ""
+
+#. Author of the plugin
+#: pms-chat-ai.php
+msgid "PMS"
+msgstr ""
+
+#. Author URI of the plugin
+#: pms-chat-ai.php
+msgid "https://pmscripts.com"
+msgstr ""
+
+#: includes/class-admin.php:48
+#: includes/class-admin.php:143
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin.php:49
+#: includes/class-admin.php:172
+msgid "Setup wizard"
+msgstr ""
+
+#: includes/class-admin.php:50
+#: includes/class-sections.php:10
+msgid "AI provider"
+msgstr ""
+
+#: includes/class-admin.php:51
+#: includes/class-i18n.php:57
+msgid "Advisor"
+msgstr ""
+
+#: includes/class-admin.php:52
+msgid "Knowledge"
+msgstr ""
+
+#: includes/class-admin.php:53
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-admin.php:54
+#: includes/class-history.php:51
+#: includes/class-sections.php:16
+msgid "Contact"
+msgstr ""
+
+#: includes/class-admin.php:55
+#: includes/class-sections.php:17
+msgid "History and budget"
+msgstr ""
+
+#: includes/class-admin.php:56
+msgid "Activation"
+msgstr ""
+
+#: includes/class-admin.php:57
+#: includes/class-test-chat.php:31
+msgid "Test chat"
+msgstr ""
+
+#: includes/class-admin.php:58
+#: includes/class-sections.php:433
+msgid "History"
+msgstr ""
+
+#: includes/class-admin.php:59
+#: includes/class-stats.php:39
+msgid "Statistics"
+msgstr ""
+
+#: includes/class-admin.php:61
+msgid "PRO"
+msgstr ""
+
+#: includes/class-admin.php:73
+#: includes/class-admin.php:252
+#: includes/class-admin.php:330
+#: includes/class-admin.php:365
+#: includes/class-history.php:148
+#: includes/class-history.php:157
+#: includes/class-reports.php:175
+#: includes/class-test-chat.php:129
+msgid "You are not allowed to manage PMS Chat AI."
+msgstr ""
+
+#: includes/class-admin.php:82
+msgid "An AI advisor that helps visitors choose products and answers questions about your business."
+msgstr ""
+
+#: includes/class-admin.php:83
+msgid "Public chat on"
+msgstr ""
+
+#: includes/class-admin.php:83
+msgid "Public chat off"
+msgstr ""
+
+#: includes/class-admin.php:86
+msgid "PMS Chat AI sections"
+msgstr ""
+
+#: includes/class-admin.php:103
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:105
+msgid "The setup wizard was changed in another window. Reload the page and try again."
+msgstr ""
+
+#: includes/class-admin.php:109
+msgid "Learning started. Pages are read in the background; the list below shows the progress."
+msgstr ""
+
+#: includes/class-admin.php:110
+msgid "The report was sent."
+msgstr ""
+
+#: includes/class-admin.php:111
+msgid "Nothing to report: no unanswered questions in the last 7 days, so no email was sent."
+msgstr ""
+
+#: includes/class-admin.php:112
+msgid "Connection works. The public chat can now be turned on in the Activation step."
+msgstr ""
+
+#. translators: %d: number of conversations
+#: includes/class-admin.php:116
+#, php-format
+msgid "%d conversation was deleted."
+msgid_plural "%d conversations were deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:121
+msgid "Setup is not finished yet."
+msgstr ""
+
+#: includes/class-admin.php:121
+#: includes/class-admin.php:181
+msgid "Continue setup"
+msgstr ""
+
+#: includes/class-admin.php:125
+msgid "Open billing"
+msgstr ""
+
+#: includes/class-admin.php:143
+msgid "Current state of your chat advisor."
+msgstr ""
+
+#: includes/class-admin.php:146
+#: includes/class-sections.php:531
+msgid "Tested"
+msgstr ""
+
+#: includes/class-admin.php:146
+#: includes/class-sections.php:531
+msgid "Not tested"
+msgstr ""
+
+#: includes/class-admin.php:147
+#: includes/class-sections.php:537
+msgid "On"
+msgstr ""
+
+#: includes/class-admin.php:147
+#: includes/class-sections.php:537
+msgid "Off"
+msgstr ""
+
+#: includes/class-admin.php:147
+msgid "Public chat"
+msgstr ""
+
+#: includes/class-admin.php:148
+msgid "Estimated cost today (UTC)"
+msgstr ""
+
+#: includes/class-admin.php:149
+msgid "Estimated cost this month (UTC)"
+msgstr ""
+
+#: includes/class-admin.php:150
+#: includes/class-sections.php:533
+msgid "Knowledge pages"
+msgstr ""
+
+#: includes/class-admin.php:154
+msgid "Configuration"
+msgstr ""
+
+#: includes/class-admin.php:156
+msgid "AI provider connected and tested"
+msgstr ""
+
+#: includes/class-admin.php:157
+msgid "Knowledge sources chosen"
+msgstr ""
+
+#: includes/class-admin.php:158
+msgid "Setup wizard finished"
+msgstr ""
+
+#: includes/class-admin.php:159
+msgid "Public chat turned on"
+msgstr ""
+
+#: includes/class-admin.php:163
+msgid "WooCommerce detected: product recommendations can use your catalog."
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "WooCommerce not detected: the advisor works with your pages only."
+msgstr ""
+
+#: includes/class-admin.php:165
+msgid "Open setup wizard"
+msgstr ""
+
+#. translators: %d: number of steps
+#: includes/class-admin.php:174
+#, php-format
+msgid "%d short steps. Every step is saved, so you can stop and continue later."
+msgstr ""
+
+#: includes/class-admin.php:179
+msgid "Setup is finished. You can change every choice in the other tabs or walk through the wizard again."
+msgstr ""
+
+#: includes/class-admin.php:180
+msgid "Setup is paused."
+msgstr ""
+
+#: includes/class-admin.php:181
+msgid "Run the wizard again"
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "Setup progress"
+msgstr ""
+
+#. translators: 1: step number, 2: number of steps, 3: step title
+#: includes/class-admin.php:190
+#, php-format
+msgid "Step %1$d of %2$d: %3$s"
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "Back"
+msgstr ""
+
+#: includes/class-admin.php:194
+msgid "Save and finish"
+msgstr ""
+
+#: includes/class-admin.php:194
+msgid "Save and continue"
+msgstr ""
+
+#: includes/class-admin.php:195
+msgid "Finish later"
+msgstr ""
+
+#: includes/class-admin.php:227
+msgid "Save"
+msgstr ""
+
+#: includes/class-admin.php:236
+msgid "Preview"
+msgstr ""
+
+#: includes/class-admin.php:237
+msgid "Computer"
+msgstr ""
+
+#: includes/class-admin.php:238
+#: includes/class-catalog.php:159
+#: includes/class-contacts.php:98
+#: includes/class-i18n.php:152
+#: includes/class-privacy.php:29
+msgid "Phone"
+msgstr ""
+
+#: includes/class-admin.php:239
+msgid "The preview updates while you change the fields above. Save to apply the changes on your website."
+msgstr ""
+
+#: includes/class-admin.php:242
+msgid "Restore default appearance"
+msgstr ""
+
+#: includes/class-admin.php:248
+msgid "Send the report for the last 7 days now"
+msgstr ""
+
+#: includes/class-admin.php:264
+msgid "What the advisor has learned"
+msgstr ""
+
+#: includes/class-admin.php:266
+msgid "No pages selected yet."
+msgstr ""
+
+#. translators: 1: learned pages, 2: pages with forms, 3: menu links
+#: includes/class-admin.php:274
+#, php-format
+msgid "%1$d pages learned, %2$d with forms, %3$d main-menu links."
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-admin.php:281
+#, php-format
+msgid "%d page is still being read in the background."
+msgid_plural "%d pages are still being read in the background."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:285
+msgid "Quote form"
+msgstr ""
+
+#: includes/class-admin.php:285
+msgid "Booking"
+msgstr ""
+
+#: includes/class-admin.php:285
+msgid "Contact form"
+msgstr ""
+
+#: includes/class-admin.php:285
+msgid "Newsletter"
+msgstr ""
+
+#: includes/class-admin.php:290
+msgid "No text found on this page"
+msgstr ""
+
+#: includes/class-admin.php:291
+msgid "Skipped: the page is not public"
+msgstr ""
+
+#. translators: 1: number of text fragments, 2: date and time
+#: includes/class-admin.php:293
+#, php-format
+msgid "%1$d fragments, %2$s"
+msgstr ""
+
+#: includes/class-admin.php:300
+msgid "Learned pages"
+msgstr ""
+
+#: includes/class-admin.php:307
+msgid "Learn the website again"
+msgstr ""
+
+#: includes/class-admin.php:308
+msgid "Pages are re-read automatically when you edit them and once a week."
+msgstr ""
+
+#: includes/class-admin.php:312
+msgid "PMS Chat AI Pro"
+msgstr ""
+
+#: includes/class-admin.php:312
+msgid "An optional add-on for shops that want more sales features. Everything in this plugin keeps working without it."
+msgstr ""
+
+#: includes/class-admin.php:314
+msgid "Matching add-ons, sets and higher-priced alternatives within the visitor’s budget"
+msgstr ""
+
+#: includes/class-admin.php:315
+msgid "Category priorities, exclusions and hand-picked sets"
+msgstr ""
+
+#: includes/class-admin.php:316
+msgid "Conversation filters, statuses, notes and export"
+msgstr ""
+
+#: includes/class-admin.php:317
+msgid "Optional summaries for your team on WhatsApp"
+msgstr ""
+
+#: includes/class-admin.php:318
+msgid "Product, contact and sales statistics"
+msgstr ""
+
+#: includes/class-admin.php:319
+msgid "Multiple chat languages and additional chat templates"
+msgstr ""
+
+#: includes/class-admin.php:323
+msgid "About PMS Chat AI Pro"
+msgstr ""
+
+#: includes/class-admin.php:324
+msgid "Licences"
+msgstr ""
+
+#. translators: %s: estimated remaining balance
+#: includes/class-alerts.php:58
+#, php-format
+msgid "Your estimated API balance is low: about %s left. Check the balance and add credits in your provider account."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-alerts.php:74
+#, php-format
+msgid "[%s] PMS Chat AI: check your API account"
+msgstr ""
+
+#: includes/class-catalog.php:13
+msgid "GPT-6 Luna — recommended, lowest cost"
+msgstr ""
+
+#: includes/class-catalog.php:14
+msgid "GPT-5.6 Luna — low cost"
+msgstr ""
+
+#: includes/class-catalog.php:15
+msgid "GPT-6.1 Sol — more capable, about 20× the cost"
+msgstr ""
+
+#: includes/class-catalog.php:30
+msgid "Claude Haiku 5.5 — recommended, lowest cost"
+msgstr ""
+
+#: includes/class-catalog.php:31
+msgid "Claude Sonnet 5.5 — more capable, about 20× the cost"
+msgstr ""
+
+#: includes/class-catalog.php:52
+msgid "Product advisor"
+msgstr ""
+
+#: includes/class-catalog.php:53
+msgid "Customer service"
+msgstr ""
+
+#: includes/class-catalog.php:54
+msgid "Both"
+msgstr ""
+
+#: includes/class-catalog.php:60
+msgid "Products"
+msgstr ""
+
+#: includes/class-catalog.php:61
+msgid "Services, packages and quotes"
+msgstr ""
+
+#: includes/class-catalog.php:62
+msgid "Sizes and attributes"
+msgstr ""
+
+#: includes/class-catalog.php:63
+msgid "Sets and matching products"
+msgstr ""
+
+#: includes/class-catalog.php:64
+msgid "Promotions"
+msgstr ""
+
+#: includes/class-catalog.php:65
+msgid "Delivery and payment"
+msgstr ""
+
+#: includes/class-catalog.php:66
+msgid "Returns and complaints"
+msgstr ""
+
+#: includes/class-catalog.php:67
+msgid "Company, showroom and contact"
+msgstr ""
+
+#: includes/class-catalog.php:73
+msgid "Only products in stock"
+msgstr ""
+
+#: includes/class-catalog.php:74
+msgid "Also products available on backorder"
+msgstr ""
+
+#: includes/class-catalog.php:80
+msgid "Say so and ask about other criteria"
+msgstr ""
+
+#: includes/class-catalog.php:81
+msgid "Say so and offer contact with the team"
+msgstr ""
+
+#: includes/class-catalog.php:87
+msgid "Hi! How can I help you today?"
+msgstr ""
+
+#: includes/class-catalog.php:88
+msgid "Hi! Looking for something specific? I can help you choose."
+msgstr ""
+
+#: includes/class-catalog.php:89
+msgid "Hello! Ask me about products, delivery or returns."
+msgstr ""
+
+#: includes/class-catalog.php:90
+msgid "Custom greeting (type it below)"
+msgstr ""
+
+#: includes/class-catalog.php:96
+msgid "Professional"
+msgstr ""
+
+#: includes/class-catalog.php:97
+msgid "Friendly"
+msgstr ""
+
+#: includes/class-catalog.php:98
+msgid "Elegant"
+msgstr ""
+
+#: includes/class-catalog.php:99
+msgid "Humorous"
+msgstr ""
+
+#: includes/class-catalog.php:100
+msgid "Playfully arrogant (never rude to customers)"
+msgstr ""
+
+#: includes/class-catalog.php:106
+msgid "Short (1–2 sentences)"
+msgstr ""
+
+#: includes/class-catalog.php:107
+msgid "Normal (up to a short paragraph)"
+msgstr ""
+
+#: includes/class-catalog.php:125
+msgid "Mon"
+msgstr ""
+
+#: includes/class-catalog.php:126
+msgid "Tue"
+msgstr ""
+
+#: includes/class-catalog.php:127
+msgid "Wed"
+msgstr ""
+
+#: includes/class-catalog.php:128
+msgid "Thu"
+msgstr ""
+
+#: includes/class-catalog.php:129
+msgid "Fri"
+msgstr ""
+
+#: includes/class-catalog.php:130
+msgid "Sat"
+msgstr ""
+
+#: includes/class-catalog.php:131
+msgid "Sun"
+msgstr ""
+
+#: includes/class-catalog.php:137
+msgid "Home page"
+msgstr ""
+
+#: includes/class-catalog.php:138
+msgid "Pages"
+msgstr ""
+
+#: includes/class-catalog.php:139
+msgid "Blog posts"
+msgstr ""
+
+#: includes/class-catalog.php:140
+msgid "Shop and categories"
+msgstr ""
+
+#: includes/class-catalog.php:141
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-catalog.php:142
+msgid "Cart"
+msgstr ""
+
+#: includes/class-catalog.php:143
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-catalog.php:149
+msgid "When the advisor cannot answer"
+msgstr ""
+
+#: includes/class-catalog.php:150
+msgid "Only when the customer asks for contact"
+msgstr ""
+
+#: includes/class-catalog.php:151
+msgid "Never"
+msgstr ""
+
+#: includes/class-catalog.php:157
+#: includes/class-contacts.php:98
+#: includes/class-i18n.php:150
+#: includes/class-privacy.php:27
+msgid "Name"
+msgstr ""
+
+#: includes/class-catalog.php:158
+#: includes/class-contacts.php:98
+#: includes/class-i18n.php:151
+#: includes/class-privacy.php:28
+msgid "Email"
+msgstr ""
+
+#: includes/class-catalog.php:165
+msgid "30 days"
+msgstr ""
+
+#: includes/class-catalog.php:166
+msgid "90 days"
+msgstr ""
+
+#: includes/class-catalog.php:167
+msgid "180 days"
+msgstr ""
+
+#: includes/class-catalog.php:168
+msgid "365 days"
+msgstr ""
+
+#: includes/class-catalog.php:174
+msgid "Administrators"
+msgstr ""
+
+#: includes/class-catalog.php:175
+msgid "Administrators and shop managers"
+msgstr ""
+
+#: includes/class-catalog.php:181
+msgid "Show a short message that the chat is unavailable"
+msgstr ""
+
+#: includes/class-catalog.php:182
+msgid "Show the message and the contact form"
+msgstr ""
+
+#: includes/class-catalog.php:188
+msgid "Same as the website"
+msgstr ""
+
+#: includes/class-catalog.php:189
+msgid "System font"
+msgstr ""
+
+#: includes/class-catalog.php:196
+msgid "No animation"
+msgstr ""
+
+#: includes/class-catalog.php:197
+msgid "Fade in"
+msgstr ""
+
+#: includes/class-catalog.php:198
+msgid "Slide up"
+msgstr ""
+
+#: includes/class-catalog.php:199
+msgid "Pop"
+msgstr ""
+
+#: includes/class-catalog.php:200
+msgid "Bounce"
+msgstr ""
+
+#: includes/class-catalog.php:201
+msgid "Slide in from the side"
+msgstr ""
+
+#: includes/class-catalog.php:202
+msgid "Wiggle"
+msgstr ""
+
+#. translators: %d: number of seconds
+#: includes/class-catalog.php:211
+#, php-format
+msgid "Disappears after %d seconds"
+msgstr ""
+
+#: includes/class-catalog.php:213
+msgid "Stays until the visitor closes it"
+msgstr ""
+
+#: includes/class-catalog.php:220
+msgid "Once per visit"
+msgstr ""
+
+#: includes/class-catalog.php:221
+msgid "Up to 2 times per visit"
+msgstr ""
+
+#: includes/class-catalog.php:222
+msgid "Up to 3 times per visit"
+msgstr ""
+
+#: includes/class-catalog.php:223
+msgid "Up to 5 times per visit"
+msgstr ""
+
+#: includes/class-catalog.php:224
+msgid "Every time a page opens"
+msgstr ""
+
+#: includes/class-catalog.php:230
+msgid "Small"
+msgstr ""
+
+#: includes/class-catalog.php:231
+msgid "Medium"
+msgstr ""
+
+#: includes/class-catalog.php:232
+msgid "Large"
+msgstr ""
+
+#: includes/class-catalog.php:238
+msgid "Light"
+msgstr ""
+
+#: includes/class-catalog.php:239
+msgid "Dark"
+msgstr ""
+
+#: includes/class-catalog.php:245
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-catalog.php:246
+msgid "Bottom left"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-contacts.php:104
+#, php-format
+msgid "[%s] New contact request from the chat"
+msgstr ""
+
+#: includes/class-history.php:37
+#: includes/class-stats.php:47
+msgid "Conversations"
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-history.php:39
+#, php-format
+msgid "Conversations with visitors. They are deleted automatically after %d days."
+msgstr ""
+
+#: includes/class-history.php:44
+msgid "No conversations yet."
+msgstr ""
+
+#: includes/class-history.php:47
+msgid "Delete the selected conversations? This cannot be undone."
+msgstr ""
+
+#: includes/class-history.php:51
+msgid "Select all conversations on this page"
+msgstr ""
+
+#: includes/class-history.php:51
+msgid "Started"
+msgstr ""
+
+#: includes/class-history.php:51
+#: includes/class-history.php:114
+msgid "Messages"
+msgstr ""
+
+#: includes/class-history.php:51
+#: includes/class-history.php:115
+#: includes/class-stats.php:49
+msgid "Estimated cost"
+msgstr ""
+
+#: includes/class-history.php:51
+#: includes/class-history.php:116
+msgid "Status"
+msgstr ""
+
+#: includes/class-history.php:57
+msgid "Contact left"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-history.php:61
+#, php-format
+msgid "Select the conversation from %s"
+msgstr ""
+
+#: includes/class-history.php:63
+#: includes/class-history.php:116
+msgid "Open"
+msgstr ""
+
+#: includes/class-history.php:63
+#: includes/class-history.php:116
+msgid "Ended"
+msgstr ""
+
+#: includes/class-history.php:65
+#: includes/class-i18n.php:161
+msgid "View"
+msgstr ""
+
+#: includes/class-history.php:65
+#: includes/class-history.php:144
+msgid "Delete this conversation? This cannot be undone."
+msgstr ""
+
+#: includes/class-history.php:65
+msgid "Delete"
+msgstr ""
+
+#: includes/class-history.php:67
+msgid "Delete selected"
+msgstr ""
+
+#. translators: 1: first shown, 2: last shown, 3: total number of conversations
+#: includes/class-history.php:85
+#, php-format
+msgid "%1$d–%2$d of %3$d"
+msgstr ""
+
+#: includes/class-history.php:97
+msgid "Previous page"
+msgstr ""
+
+#: includes/class-history.php:98
+msgid "Next page"
+msgstr ""
+
+#: includes/class-history.php:100
+msgid "Conversation pages"
+msgstr ""
+
+#: includes/class-history.php:107
+msgid "All conversations"
+msgstr ""
+
+#: includes/class-history.php:109
+msgid "This conversation no longer exists."
+msgstr ""
+
+#: includes/class-history.php:118
+msgid "Summary"
+msgstr ""
+
+#: includes/class-history.php:123
+msgid "Contact left by the visitor"
+msgstr ""
+
+#: includes/class-history.php:131
+msgid "Contact details"
+msgstr ""
+
+#: includes/class-history.php:144
+msgid "Delete this conversation"
+msgstr ""
+
+#. translators: %s: shop name
+#: includes/class-i18n.php:48
+#, php-format
+msgid "I help with choosing products and questions about shopping at %s. Tell me what you are looking for."
+msgstr ""
+
+#: includes/class-i18n.php:49
+msgid "I help with choosing products and questions about shopping in this store. Tell me what you are looking for."
+msgstr ""
+
+#. translators: %s: business name
+#: includes/class-i18n.php:51
+#, php-format
+msgid "I help with questions about %s. Tell me what you need."
+msgstr ""
+
+#: includes/class-i18n.php:52
+msgid "I help with questions about this business. Tell me what you need."
+msgstr ""
+
+#: includes/class-i18n.php:53
+msgid "Sorry, I cannot answer right now. Please try again in a moment."
+msgstr ""
+
+#: includes/class-i18n.php:54
+msgid "The chat is not available at the moment."
+msgstr ""
+
+#: includes/class-i18n.php:55
+msgid "The chat is not available at the moment. You can leave your contact details and our team will get back to you."
+msgstr ""
+
+#: includes/class-i18n.php:56
+msgid "Your message is too long. Please shorten it."
+msgstr ""
+
+#. translators: 1: warning number, 2: maximum number of warnings
+#: includes/class-i18n.php:59
+#, php-format
+msgid "Warning %1$d of %2$d: please use this chat only for questions about our shop. Further attempts will end the conversation."
+msgstr ""
+
+#: includes/class-i18n.php:60
+msgid "This conversation has been ended. You can start a new one later."
+msgstr ""
+
+#: includes/class-i18n.php:61
+msgid "The chat is not available to you at the moment. Please try again later."
+msgstr ""
+
+#: includes/class-i18n.php:134
+msgid "Open chat"
+msgstr ""
+
+#: includes/class-i18n.php:135
+msgid "Open chat – new message"
+msgstr ""
+
+#: includes/class-i18n.php:136
+msgid "How can we help you?"
+msgstr ""
+
+#: includes/class-i18n.php:137
+msgid "Close message"
+msgstr ""
+
+#: includes/class-i18n.php:138
+msgid "Close chat"
+msgstr ""
+
+#: includes/class-i18n.php:139
+msgid "End conversation"
+msgstr ""
+
+#: includes/class-i18n.php:140
+msgid "Usually answers within seconds"
+msgstr ""
+
+#: includes/class-i18n.php:141
+msgid "You are chatting with an AI assistant. Prices and availability come from the shop."
+msgstr ""
+
+#: includes/class-i18n.php:142
+msgid "Show more"
+msgstr ""
+
+#: includes/class-i18n.php:143
+msgid "Show less"
+msgstr ""
+
+#: includes/class-i18n.php:144
+msgid "Write a message…"
+msgstr ""
+
+#: includes/class-i18n.php:145
+#: includes/class-test-chat.php:53
+msgid "Send"
+msgstr ""
+
+#: includes/class-i18n.php:146
+msgid "Writing…"
+msgstr ""
+
+#: includes/class-i18n.php:147
+msgid "Sorry, something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-i18n.php:148
+msgid "Leave your contact"
+msgstr ""
+
+#: includes/class-i18n.php:149
+msgid "Leave your details and our team will contact you. This is optional."
+msgstr ""
+
+#: includes/class-i18n.php:153
+#: includes/class-privacy.php:30
+msgid "Message"
+msgstr ""
+
+#: includes/class-i18n.php:154
+msgid "I agree to be contacted about my question."
+msgstr ""
+
+#: includes/class-i18n.php:155
+msgid "Please confirm that we may contact you."
+msgstr ""
+
+#: includes/class-i18n.php:156
+msgid "Send details"
+msgstr ""
+
+#: includes/class-i18n.php:157
+msgid "Thank you! Our team will contact you."
+msgstr ""
+
+#: includes/class-i18n.php:158
+msgid "Please check the email address."
+msgstr ""
+
+#: includes/class-i18n.php:159
+msgid "Please enter an email address or a phone number."
+msgstr ""
+
+#: includes/class-i18n.php:160
+msgid "The conversation has ended."
+msgstr ""
+
+#: includes/class-i18n.php:162
+msgid "Add to cart"
+msgstr ""
+
+#: includes/class-i18n.php:163
+msgid "I am looking for a linen shirt."
+msgstr ""
+
+#: includes/class-i18n.php:164
+msgid "Here is a shirt that matches. Shall I check your size?"
+msgstr ""
+
+#: includes/class-i18n.php:165
+msgid "Linen shirt"
+msgstr ""
+
+#: includes/class-i18n.php:166
+msgid "End this conversation? The chat history in this window will be cleared."
+msgstr ""
+
+#: includes/class-i18n.php:167
+msgid "Yes, end it"
+msgstr ""
+
+#: includes/class-i18n.php:168
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-i18n.php:169
+msgid "This chat is protected by reCAPTCHA. Google’s Privacy Policy and Terms of Service apply."
+msgstr ""
+
+#: includes/class-i18n.php:170
+msgid "We could not confirm that you are not a bot. Please refresh the page and try again."
+msgstr ""
+
+#: includes/class-privacy.php:31
+msgid "Date"
+msgstr ""
+
+#: includes/class-privacy.php:37
+msgid "Conversation"
+msgstr ""
+
+#: includes/class-privacy.php:54
+msgid "This website uses an AI chat advisor (PMS Chat AI). Messages you type in the chat are sent to the AI provider chosen by the site owner (OpenAI or Anthropic) to generate answers, together with the relevant product and page information. Conversations are stored on this website and deleted automatically after the retention period set by the site owner. Contact details are stored only if you enter them in the contact form and agree to be contacted. The chat creates a random conversation identifier in your browser only after you open it. During a visit it also keeps short-lived markers in the browser so that its greeting, hints and suggestions are not repeated too often."
+msgstr ""
+
+#: includes/class-provider.php:121
+msgid "The API key was rejected. Check that you copied the whole key and that it has not been deleted."
+msgstr ""
+
+#: includes/class-provider.php:122
+msgid "Your API account has no credits left. Add credits in your provider’s billing settings."
+msgstr ""
+
+#: includes/class-provider.php:123
+msgid "The spending limit set in your provider account has been reached."
+msgstr ""
+
+#: includes/class-provider.php:124
+msgid "The provider’s rate limit was reached. Try again in a moment."
+msgstr ""
+
+#: includes/class-provider.php:125
+msgid "The provider is temporarily overloaded. Try again in a moment."
+msgstr ""
+
+#: includes/class-provider.php:126
+msgid "The provider did not answer in time. Try again in a moment."
+msgstr ""
+
+#: includes/class-provider.php:127
+msgid "Could not connect to the provider from this server."
+msgstr ""
+
+#: includes/class-provider.php:128
+msgid "The provider reported a temporary error. Try again later."
+msgstr ""
+
+#: includes/class-provider.php:129
+msgid "The selected model is not available for this API key."
+msgstr ""
+
+#: includes/class-provider.php:130
+msgid "The provider rejected the request."
+msgstr ""
+
+#: includes/class-provider.php:131
+msgid "The provider declined to answer this message."
+msgstr ""
+
+#: includes/class-provider.php:132
+msgid "The provider returned an empty answer."
+msgstr ""
+
+#: includes/class-provider.php:133
+msgid "No API key is saved for the selected provider."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-reports.php:132
+#, php-format
+msgid "[%s] Questions your site does not answer yet"
+msgstr ""
+
+#: includes/class-reports.php:134
+msgid "Visitors asked the chat about these topics in the last 7 days, and the advisor could not find the answer on your site. Add the information to your pages so the advisor can answer next time."
+msgstr ""
+
+#. translators: 1: position, 2: question, 3: number of times asked
+#: includes/class-reports.php:139
+#, php-format
+msgid "%1$d. %2$s (asked %3$d time)"
+msgid_plural "%1$d. %2$s (asked %3$d times)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-reports.php:145
+msgid "Email addresses and phone numbers of visitors are removed from this report."
+msgstr ""
+
+#: includes/class-reports.php:146
+msgid "Turn this email off in PMS Chat AI > Contact > Weekly report."
+msgstr ""
+
+#: includes/class-sections.php:9
+msgid "Language"
+msgstr ""
+
+#: includes/class-sections.php:9
+msgid "Language of this panel and of the chat on your site."
+msgstr ""
+
+#: includes/class-sections.php:10
+msgid "Connect your own API account. Usage is billed by the provider directly to you."
+msgstr ""
+
+#: includes/class-sections.php:11
+#: includes/class-sections.php:532
+msgid "Role"
+msgstr ""
+
+#: includes/class-sections.php:11
+msgid "What the advisor should help visitors with."
+msgstr ""
+
+#: includes/class-sections.php:12
+msgid "Knowledge sources"
+msgstr ""
+
+#: includes/class-sections.php:12
+msgid "The advisor answers only from the pages and products you allow."
+msgstr ""
+
+#: includes/class-sections.php:13
+#: includes/class-sections.php:535
+msgid "Allowed topics"
+msgstr ""
+
+#: includes/class-sections.php:13
+msgid "Questions outside these topics receive a short, polite refusal."
+msgstr ""
+
+#: includes/class-sections.php:14
+msgid "Recommendations"
+msgstr ""
+
+#: includes/class-sections.php:14
+msgid "How the advisor suggests products."
+msgstr ""
+
+#: includes/class-sections.php:15
+msgid "Appearance and availability"
+msgstr ""
+
+#: includes/class-sections.php:15
+msgid "How the chat looks, speaks and when it is shown."
+msgstr ""
+
+#: includes/class-sections.php:16
+msgid "When the advisor offers contact with your team and which details a visitor may leave."
+msgstr ""
+
+#: includes/class-sections.php:17
+msgid "Data retention, access and enforced cost limits."
+msgstr ""
+
+#: includes/class-sections.php:18
+#: includes/class-sections.php:537
+msgid "Weekly report"
+msgstr ""
+
+#: includes/class-sections.php:18
+msgid "Weekly email with questions your site doesn’t answer yet."
+msgstr ""
+
+#: includes/class-sections.php:19
+msgid "Test and activation"
+msgstr ""
+
+#: includes/class-sections.php:19
+msgid "Review the configuration and turn on the public chat."
+msgstr ""
+
+#: includes/class-sections.php:46
+#: includes/class-settings.php:137
+msgid "Unknown settings section."
+msgstr ""
+
+#: includes/class-sections.php:47
+#: includes/class-settings.php:134
+#: includes/class-settings.php:143
+msgid "Settings were changed in another window. Reload the page and try again."
+msgstr ""
+
+#: includes/class-sections.php:48
+msgid "This does not look like an API key for the selected provider. Copy the whole key from the provider’s API keys page."
+msgstr ""
+
+#: includes/class-sections.php:49
+msgid "The key could not be stored securely: the sodium PHP extension is not available on this server."
+msgstr ""
+
+#: includes/class-sections.php:50
+msgid "Choose at least one allowed topic."
+msgstr ""
+
+#: includes/class-sections.php:51
+msgid "Choose at least one place where the chat is shown."
+msgstr ""
+
+#: includes/class-sections.php:52
+msgid "Check the opening hours: use the HH:MM format and an end time later than the start time."
+msgstr ""
+
+#: includes/class-sections.php:53
+msgid "Use a colour in the #RRGGBB format."
+msgstr ""
+
+#: includes/class-sections.php:54
+msgid "Type your custom greeting or choose one of the ready greetings."
+msgstr ""
+
+#: includes/class-sections.php:55
+msgid "Allow at least an email address or a phone number, so your team can reply."
+msgstr ""
+
+#: includes/class-sections.php:56
+msgid "Enter a valid email address for contact notifications."
+msgstr ""
+
+#: includes/class-sections.php:57
+msgid "Enter a valid email address for the weekly report, or leave it empty."
+msgstr ""
+
+#: includes/class-sections.php:58
+msgid "Check the limits: every value must be a number within the allowed range, and the monthly limit cannot be lower than the daily limit."
+msgstr ""
+
+#: includes/class-sections.php:59
+msgid "reCAPTCHA needs a site key and a secret key copied from the reCAPTCHA admin console (version 3)."
+msgstr ""
+
+#: includes/class-sections.php:60
+msgid "Google rejected this reCAPTCHA secret key. Copy the secret key of the same v3 site again."
+msgstr ""
+
+#: includes/class-sections.php:61
+msgid "Check the balance: enter an amount in USD and the date it was shown in your provider account (not in the future)."
+msgstr ""
+
+#: includes/class-sections.php:62
+msgid "Test the connection with the AI provider before turning on the public chat."
+msgstr ""
+
+#: includes/class-sections.php:64
+msgid "The value could not be saved."
+msgstr ""
+
+#: includes/class-sections.php:69
+msgid "Panel language"
+msgstr ""
+
+#: includes/class-sections.php:70
+#: includes/class-sections.php:536
+msgid "Chat language"
+msgstr ""
+
+#: includes/class-sections.php:70
+msgid "The advisor answers visitors in this language."
+msgstr ""
+
+#: includes/class-sections.php:86
+msgid "Provider"
+msgstr ""
+
+#: includes/class-sections.php:88
+msgid "Model"
+msgstr ""
+
+#: includes/class-sections.php:96
+msgid "If the model does not belong to the selected provider, the provider’s recommended model is used."
+msgstr ""
+
+#: includes/class-sections.php:98
+msgid "API key"
+msgstr ""
+
+#. translators: %s: last four characters of the saved API key
+#: includes/class-sections.php:102
+#, php-format
+msgid "A key ending in …%s is saved. Leave empty to keep it."
+msgstr ""
+
+#: includes/class-sections.php:103
+msgid "No key saved for this provider yet."
+msgstr ""
+
+#: includes/class-sections.php:105
+msgid "Remove the saved key for the selected provider"
+msgstr ""
+
+#: includes/class-sections.php:107
+msgid "Connection tested"
+msgstr ""
+
+#: includes/class-sections.php:108
+msgid "Connection not tested"
+msgstr ""
+
+#. translators: %s: provider name
+#: includes/class-sections.php:118
+#, php-format
+msgid "How to get an API key: %s"
+msgstr ""
+
+#: includes/class-sections.php:119
+msgid "Create an API account or sign in:"
+msgstr ""
+
+#: includes/class-sections.php:120
+msgid "Add prepaid credits in the billing settings. The plugin never asks for card details."
+msgstr ""
+
+#: includes/class-sections.php:121
+msgid "Create a new secret key, copy it once and paste it above."
+msgstr ""
+
+#: includes/class-sections.php:122
+msgid "Optionally set a monthly spending limit in your provider account as an extra safeguard."
+msgstr ""
+
+#: includes/class-sections.php:125
+msgid "A Claude.ai subscription (Pro or Max) does not include API usage. The API is billed separately in the Claude Console."
+msgstr ""
+
+#: includes/class-sections.php:126
+msgid "A ChatGPT subscription (Plus, Pro, Business) does not include API usage. The API is billed separately on the OpenAI platform."
+msgstr ""
+
+#: includes/class-sections.php:127
+msgid "The final amount is always the one shown by your provider. The plugin’s cost figures are estimates based on the token usage reported by the API."
+msgstr ""
+
+#: includes/class-sections.php:127
+msgid "Pricing"
+msgstr ""
+
+#: includes/class-sections.php:143
+msgid "The advisor works as"
+msgstr ""
+
+#: includes/class-sections.php:145
+msgid "WooCommerce is not active, so the advisor answers from your selected pages only."
+msgstr ""
+
+#: includes/class-sections.php:156
+msgid "Learn the whole website automatically (recommended)"
+msgstr ""
+
+#: includes/class-sections.php:157
+msgid "Use only the pages I select"
+msgstr ""
+
+#: includes/class-sections.php:158
+msgid "How the advisor learns your website"
+msgstr ""
+
+#: includes/class-sections.php:159
+msgid "Automatic learning reads every public page, service, portfolio item, course and recent post the way visitors see them, including page-builder content, finds contact, booking and quote forms and follows your main menu. Changed pages are re-read automatically. Cart, checkout, account, password-protected and noindex pages are never used."
+msgstr ""
+
+#. translators: %d: number of pages
+#: includes/class-sections.php:164
+#, php-format
+msgid "Pages to skip in automatic learning (%d skipped)"
+msgstr ""
+
+#: includes/class-sections.php:167
+#: includes/class-sections.php:174
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-sections.php:170
+msgid "Pages for “Use only the pages I select”"
+msgstr ""
+
+#: includes/class-sections.php:171
+msgid "There are no published public pages yet."
+msgstr ""
+
+#: includes/class-sections.php:176
+msgid "Only published pages without a password are listed. Cart, checkout and account pages are never used."
+msgstr ""
+
+#: includes/class-sections.php:178
+msgid "Use the WooCommerce product catalog (current prices and stock)"
+msgstr ""
+
+#: includes/class-sections.php:181
+msgid "Product categories"
+msgstr ""
+
+#: includes/class-sections.php:185
+msgid "Leave all unchecked to use every visible category."
+msgstr ""
+
+#: includes/class-sections.php:237
+msgid "The advisor may talk about"
+msgstr ""
+
+#: includes/class-sections.php:240
+msgid "Always refused: homework, programming, general knowledge and anything unrelated to your business. Totals and discounts are calculated only with real prices from your site, never with numbers made up by the visitor."
+msgstr ""
+
+#: includes/class-sections.php:251
+msgid "Maximum products in one answer"
+msgstr ""
+
+#: includes/class-sections.php:252
+msgid "Recommend"
+msgstr ""
+
+#: includes/class-sections.php:253
+msgid "When nothing matches"
+msgstr ""
+
+#: includes/class-sections.php:256
+msgid "Matching add-ons, sets and higher-priced alternatives are part of PMS Chat AI Pro."
+msgstr ""
+
+#: includes/class-sections.php:274
+msgid "Advisor name"
+msgstr ""
+
+#: includes/class-sections.php:274
+msgid "Shown in the chat header, for example “Anna” or “Shop advisor”. Leave empty for “Advisor”."
+msgstr ""
+
+#: includes/class-sections.php:275
+msgid "Greeting"
+msgstr ""
+
+#: includes/class-sections.php:276
+msgid "Suggested questions under the greeting"
+msgstr ""
+
+#. translators: %d: button number
+#: includes/class-sections.php:279
+#, php-format
+msgid "Button %d"
+msgstr ""
+
+#: includes/class-sections.php:281
+msgid "Visitors can click a button instead of typing. Up to 60 characters each, in the chat language. Leave empty to hide."
+msgstr ""
+
+#: includes/class-sections.php:282
+msgid "Custom greeting"
+msgstr ""
+
+#: includes/class-sections.php:282
+msgid "Used when “Custom greeting” is selected. Up to 200 characters, written in the chat language."
+msgstr ""
+
+#: includes/class-sections.php:283
+msgid "Tone"
+msgstr ""
+
+#: includes/class-sections.php:284
+msgid "Answer length"
+msgstr ""
+
+#: includes/class-sections.php:285
+msgid "Chat button position"
+msgstr ""
+
+#: includes/class-sections.php:286
+msgid "Distance from the side (px)"
+msgstr ""
+
+#: includes/class-sections.php:286
+msgid "0–200. Move the chat button away from other buttons, such as “back to top”."
+msgstr ""
+
+#: includes/class-sections.php:287
+msgid "Distance from the bottom (px)"
+msgstr ""
+
+#: includes/class-sections.php:287
+msgid "0–200."
+msgstr ""
+
+#: includes/class-sections.php:288
+msgid "Main colour"
+msgstr ""
+
+#: includes/class-sections.php:288
+msgid "Format #RRGGBB. The text colour on it is chosen automatically for good contrast."
+msgstr ""
+
+#: includes/class-sections.php:289
+msgid "Font"
+msgstr ""
+
+#: includes/class-sections.php:290
+msgid "Rounded corners"
+msgstr ""
+
+#: includes/class-sections.php:291
+msgid "Style"
+msgstr ""
+
+#: includes/class-sections.php:293
+msgid "Shadow under the chat button and window"
+msgstr ""
+
+#: includes/class-sections.php:295
+msgid "Chat button entrance"
+msgstr ""
+
+#: includes/class-sections.php:295
+msgid "Played once when a page opens. Visitors who prefer less motion see no animation."
+msgstr ""
+
+#: includes/class-sections.php:297
+msgid "Show a short message next to the chat button"
+msgstr ""
+
+#: includes/class-sections.php:297
+msgid "Appears once the page has loaded and the button can be seen. It also disappears when the chat is opened."
+msgstr ""
+
+#: includes/class-sections.php:299
+msgid "Message text"
+msgstr ""
+
+#: includes/class-sections.php:299
+msgid "Up to 5 messages, one per line, each up to 80 characters, in the chat language. With several, the next one is shown each time. Leave empty for “How can we help you?”."
+msgstr ""
+
+#: includes/class-sections.php:301
+msgid "How long the message stays"
+msgstr ""
+
+#: includes/class-sections.php:302
+msgid "On other pages"
+msgstr ""
+
+#: includes/class-sections.php:304
+msgid "Show it every time on the home page"
+msgstr ""
+
+#: includes/class-sections.php:304
+msgid "Even when the visitor closed it before or it disappeared by itself."
+msgstr ""
+
+#: includes/class-sections.php:308
+msgid "Layer (z-index)"
+msgstr ""
+
+#: includes/class-sections.php:308
+msgid "Decides what stays on top when parts of the page overlap: a higher number sits above a lower one. If the chat button shows on top of your opened menu or pop-ups, lower it (for example to 999). If the button hides behind other elements, raise it. The open chat window always comes to the front. Default 99990."
+msgstr ""
+
+#: includes/class-sections.php:310
+msgid "Where the chat is shown"
+msgstr ""
+
+#: includes/class-sections.php:313
+msgid "Always (24/7)"
+msgstr ""
+
+#: includes/class-sections.php:313
+msgid "Only during the hours below"
+msgstr ""
+
+#: includes/class-sections.php:313
+msgid "Chat availability"
+msgstr ""
+
+#: includes/class-sections.php:314
+msgid "Chat hours"
+msgstr ""
+
+#: includes/class-sections.php:315
+msgid "Your team’s working hours (the advisor uses them when talking about contact)"
+msgstr ""
+
+#: includes/class-sections.php:317
+msgid "Show “Powered by PMS” in the chat window"
+msgstr ""
+
+#: includes/class-sections.php:319
+msgid "The free package from PMScripts.com always shows the PMS credit. The WordPress.org version and PMS Chat AI Pro let you turn it off."
+msgstr ""
+
+#: includes/class-sections.php:320
+msgid "Optional. The chat works the same way with the credit turned off."
+msgstr ""
+
+#: includes/class-sections.php:396
+msgid "Offer contact with your team"
+msgstr ""
+
+#: includes/class-sections.php:397
+msgid "Details a visitor may leave (always optional)"
+msgstr ""
+
+#: includes/class-sections.php:400
+msgid "Send new contact requests to"
+msgstr ""
+
+#: includes/class-sections.php:400
+msgid "Email address of your team."
+msgstr ""
+
+#: includes/class-sections.php:402
+msgid "Visitors can always chat without leaving any contact details."
+msgstr ""
+
+#: includes/class-sections.php:419
+msgid "Send a weekly email with questions your site doesn’t answer yet"
+msgstr ""
+
+#: includes/class-sections.php:419
+msgid "Off by default. Every Monday you get the questions the advisor could not answer from your pages, grouped and counted, with links to the conversations. Sent only when there is something to report; visitor emails and phone numbers are removed."
+msgstr ""
+
+#: includes/class-sections.php:421
+msgid "Send the report to"
+msgstr ""
+
+#: includes/class-sections.php:421
+msgid "Leave empty to use the address for contact requests."
+msgstr ""
+
+#: includes/class-sections.php:434
+msgid "Delete conversations after"
+msgstr ""
+
+#: includes/class-sections.php:435
+msgid "Who can read conversations"
+msgstr ""
+
+#: includes/class-sections.php:436
+msgid "Limits"
+msgstr ""
+
+#: includes/class-sections.php:437
+msgid "Messages per conversation"
+msgstr ""
+
+#: includes/class-sections.php:437
+msgid "2–200 visitor messages."
+msgstr ""
+
+#: includes/class-sections.php:438
+msgid "Maximum message length (characters)"
+msgstr ""
+
+#: includes/class-sections.php:438
+msgid "100–4000."
+msgstr ""
+
+#: includes/class-sections.php:439
+msgid "Messages per visitor per minute"
+msgstr ""
+
+#: includes/class-sections.php:439
+msgid "1–60. Protects against abuse."
+msgstr ""
+
+#: includes/class-sections.php:440
+msgid "Maximum cost of one conversation (USD)"
+msgstr ""
+
+#: includes/class-sections.php:440
+msgid "Estimated from API usage."
+msgstr ""
+
+#: includes/class-sections.php:441
+msgid "Daily cost limit (USD)"
+msgstr ""
+
+#: includes/class-sections.php:442
+msgid "Monthly cost limit (USD)"
+msgstr ""
+
+#: includes/class-sections.php:443
+msgid "When a limit is reached"
+msgstr ""
+
+#: includes/class-sections.php:445
+msgid "Limits are enforced before every API request, also when many visitors write at the same time. They are estimates based on the provider’s token prices; your provider’s bill is final."
+msgstr ""
+
+#: includes/class-sections.php:446
+msgid "Estimated API balance (optional)"
+msgstr ""
+
+#: includes/class-sections.php:446
+msgid "Providers do not share the account balance with plugins. Enter the balance shown in your provider account and the date; the plugin subtracts the estimated costs since then and warns you below the threshold. Leave the balance empty to turn this off."
+msgstr ""
+
+#: includes/class-sections.php:447
+msgid "Balance on that day (USD)"
+msgstr ""
+
+#: includes/class-sections.php:448
+msgid "Date of the balance"
+msgstr ""
+
+#: includes/class-sections.php:449
+msgid "Warn below (USD)"
+msgstr ""
+
+#: includes/class-sections.php:449
+msgid "Shown in this panel and sent by email at most once a day."
+msgstr ""
+
+#. translators: %s: estimated remaining balance
+#: includes/class-sections.php:452
+#, php-format
+msgid "Estimated balance now: %s"
+msgstr ""
+
+#: includes/class-sections.php:454
+msgid "Bot protection (Google reCAPTCHA v3)"
+msgstr ""
+
+#: includes/class-sections.php:455
+msgid "Check with reCAPTCHA v3 that a person starts the conversation"
+msgstr ""
+
+#: includes/class-sections.php:455
+msgid "Optional. Google’s script loads only after the visitor opens the chat. Create v3 keys for this domain in the reCAPTCHA admin console and mention reCAPTCHA in your privacy policy and cookie settings."
+msgstr ""
+
+#: includes/class-sections.php:457
+msgid "Site key"
+msgstr ""
+
+#: includes/class-sections.php:461
+msgid "Secret key"
+msgstr ""
+
+#. translators: %s: last four characters of the saved secret
+#: includes/class-sections.php:465
+#, php-format
+msgid "A secret ending in …%s is saved. Leave empty to keep it."
+msgstr ""
+
+#: includes/class-sections.php:466
+msgid "No secret saved yet."
+msgstr ""
+
+#: includes/class-sections.php:467
+msgid "Lenient (0.3)"
+msgstr ""
+
+#: includes/class-sections.php:467
+msgid "Balanced (0.5)"
+msgstr ""
+
+#: includes/class-sections.php:467
+msgid "Strict (0.7)"
+msgstr ""
+
+#: includes/class-sections.php:467
+msgid "Minimum score"
+msgstr ""
+
+#: includes/class-sections.php:468
+msgid "reCAPTCHA admin console"
+msgstr ""
+
+#: includes/class-sections.php:469
+msgid "Warn about abuse and end the conversation after the third attempt"
+msgstr ""
+
+#: includes/class-sections.php:469
+msgid "Attempts to trick the advisor and repeated spam count as abuse. After the third one the conversation ends and the visitor can start a new one after 30 minutes. Off-topic questions are only redirected."
+msgstr ""
+
+#: includes/class-sections.php:470
+msgid "Delete all PMS Chat AI data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-sections.php:470
+msgid "Deactivating the plugin never deletes data."
+msgstr ""
+
+#: includes/class-sections.php:530
+msgid "Provider and model"
+msgstr ""
+
+#: includes/class-sections.php:531
+msgid "Connection"
+msgstr ""
+
+#: includes/class-sections.php:533
+msgid "Whole website, automatically"
+msgstr ""
+
+#: includes/class-sections.php:534
+msgid "Product catalog"
+msgstr ""
+
+#: includes/class-sections.php:534
+msgid "Used"
+msgstr ""
+
+#: includes/class-sections.php:534
+msgid "Not used"
+msgstr ""
+
+#: includes/class-sections.php:534
+msgid "WooCommerce not active"
+msgstr ""
+
+#. translators: 1: daily limit, 2: monthly limit, both in USD
+#: includes/class-sections.php:539
+msgid "Cost limits"
+msgstr ""
+
+#. translators: 1: daily limit, 2: monthly limit, both in USD
+#: includes/class-sections.php:539
+#, php-format
+msgid "%1$s USD per day, %2$s USD per month"
+msgstr ""
+
+#: includes/class-sections.php:544
+msgid "Before going public, test the advisor privately. Only administrators see the private test."
+msgstr ""
+
+#: includes/class-sections.php:546
+msgid "Show the chat to visitors"
+msgstr ""
+
+#: includes/class-sections.php:547
+msgid "You can turn the public chat off at any time."
+msgstr ""
+
+#: includes/class-sections.php:577
+msgid "Show"
+msgstr ""
+
+#: includes/class-sections.php:577
+msgid "Hide"
+msgstr ""
+
+#. translators: %s: day of the week
+#: includes/class-sections.php:621
+#, php-format
+msgid "%s from"
+msgstr ""
+
+#. translators: %s: day of the week
+#: includes/class-sections.php:623
+#, php-format
+msgid "%s to"
+msgstr ""
+
+#: includes/class-stats.php:39
+msgid "Costs are estimates from the token usage reported by the API. Your provider’s bill is final."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-stats.php:43
+#, php-format
+msgid "%d days"
+msgstr ""
+
+#: includes/class-stats.php:48
+msgid "Visitor messages"
+msgstr ""
+
+#: includes/class-stats.php:50
+msgid "Average cost per conversation"
+msgstr ""
+
+#: includes/class-stats.php:51
+msgid "API calls"
+msgstr ""
+
+#: includes/class-stats.php:52
+msgid "Input / output tokens"
+msgstr ""
+
+#: includes/class-stats.php:53
+msgid "Input read from the prompt cache (cheaper)"
+msgstr ""
+
+#: includes/class-stats.php:54
+msgid "Average response time"
+msgstr ""
+
+#: includes/class-stats.php:55
+msgid "Errors"
+msgstr ""
+
+#: includes/class-stats.php:56
+msgid "Messages stopped by limits"
+msgstr ""
+
+#: includes/class-stats.php:57
+msgid "Contact requests"
+msgstr ""
+
+#: includes/class-test-chat.php:19
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-test-chat.php:20
+msgid "Save the key first. The test sends one very short request, which costs a fraction of a cent."
+msgstr ""
+
+#: includes/class-test-chat.php:31
+msgid "A private conversation visible only to administrators. It uses the current settings, your API key and the cost limits."
+msgstr ""
+
+#. translators: %s: response time in seconds
+#: includes/class-test-chat.php:43
+#, php-format
+msgid "%s s"
+msgstr ""
+
+#: includes/class-test-chat.php:52
+msgid "Your message"
+msgstr ""
+
+#. translators: 1: number of API calls, 2: input tokens, 3: output tokens, 4: estimated cost
+#: includes/class-test-chat.php:57
+#, php-format
+msgid "This conversation: %1$d API calls, %2$d input tokens, %3$d output tokens, estimated cost %4$s."
+msgstr ""
+
+#: includes/class-test-chat.php:60
+msgid "Start a new test conversation"
+msgstr ""
+
+#: includes/class-test-chat.php:101
+msgid "The daily cost limit has been reached."
+msgstr ""
+
+#: includes/class-test-chat.php:102
+msgid "The monthly cost limit has been reached."
+msgstr ""
+
+#: includes/class-test-chat.php:103
+msgid "The cost limit for this conversation has been reached."
+msgstr ""
+
+#: includes/class-test-chat.php:104
+msgid "The message limit for this conversation has been reached."
+msgstr ""
+
+#: includes/class-test-chat.php:105
+msgid "Too many messages in a short time."
+msgstr ""
+
+#: includes/class-test-chat.php:106
+msgid "Too many messages on the whole site in a short time."
+msgstr ""
+
+#: includes/class-updater.php:127
+msgid "Invalid PMS update identifier."
+msgstr ""
+
+#: includes/class-updater.php:128
+msgid "The update package does not match the selected plugin."
+msgstr ""
+
+#: includes/class-updater.php:130
+msgid "The signed update manifest expired or changed. Refresh the plugin list."
+msgstr ""
+
+#: includes/class-updater.php:132
+msgid "Could not create a temporary update file."
+msgstr ""
+
+#: includes/class-updater.php:136
+msgid "The signed PMS update package could not be verified."
+msgstr ""
+
+#: includes/class-updater.php:147
+msgid "The server requires ZipArchive to verify PMS updates."
+msgstr ""
+
+#: includes/class-updater.php:149
+msgid "The update package is not a valid ZIP file."
+msgstr ""
+
+#: includes/class-updater.php:152
+msgid "The update package has an invalid file count."
+msgstr ""
+
+#: includes/class-updater.php:168
+msgid "The update package contains a disallowed path."
+msgstr ""
+
+#: includes/class-updater.php:174
+msgid "The extracted update package is too large."
+msgstr ""
+
+#: includes/class-updater.php:180
+msgid "The package is missing the main plugin file."
+msgstr ""
+
+#: includes/class-updater.php:184
+msgid "The package version does not match the signed manifest."
+msgstr ""
