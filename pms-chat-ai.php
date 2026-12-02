@@ -3,7 +3,7 @@
  * Plugin Name:       PMS Chat AI Lite
  * Plugin URI:        https://pmscripts.com/chat-ai/
  * Description:       AI sales and customer-service advisor that answers visitors in a chat window on your site, using your own OpenAI or Anthropic API key.
- * Version:           0.2.43
+ * Version:           0.2.44
  * Requires at least: 6.9
  * Requires PHP:      7.4
  * Author:            PMS
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) exit;
 
 require_once __DIR__ . '/includes/pms-admin-theme.php';
 
-const VERSION = '0.2.43';
+const VERSION = '0.2.44';
 const DISTRIBUTION_CHANNEL = 'wordpressorg';
 const PLUGIN_FILE = __FILE__;
 

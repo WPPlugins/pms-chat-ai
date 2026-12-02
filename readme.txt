@@ -4,7 +4,7 @@ Tags: ai chat, chatbot, woocommerce, customer service, openai
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.43
+Stable tag: 0.2.44
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -109,6 +109,9 @@ Yes. The chat loads its data through the REST API. With full-page caching, a cha
 3. Appearance settings with a live preview.
 
 == Changelog ==
+
+= 0.2.44 =
+* Maintenance release.
 
 = 0.2.43 =
 * Maintenance release.
